@@ -1,0 +1,38 @@
+ 
+  * {
+    margin: 30;
+  }
+
+  html, body {
+    height: 100%;
+  }
+
+  body {
+    background-image: url(./assets/puppy.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    background-repeat: no-repeat;  
+
+    /* aligns text to the left of the screen*/
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;  
+    align-items: flex-start; 
+    min-height: 100vh;       
+    padding-left: 10%;    
+    
+    text-align: left;         
+  }
+
+  .card, .read-the-docs, h1 {
+    /* box appears and centers text within the box */
+    background-color: rgba(255, 255, 255, 0.9); 
+    padding: 3rem;
+    border-radius: 12px;
+    max-width: 500px; 
+
+    text-align: center;
+  }
+
